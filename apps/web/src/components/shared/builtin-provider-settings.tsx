@@ -50,6 +50,9 @@ const PRESET_ORDER: BuiltinProviderPreset[] = [
   'stepfun',
   'stepfun-coding',
   'nvidia',
+  'huggingface',
+  'ollama',
+  'lmstudio',
   'custom',
 ];
 

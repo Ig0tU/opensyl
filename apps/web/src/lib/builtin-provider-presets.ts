@@ -220,6 +220,27 @@ export const BUILTIN_PROVIDER_PRESETS: Record<BuiltinProviderPreset, BuiltinPres
     placeholder: 'nvapi-...',
     modelPlaceholder: 'nvidia/llama-3.1-nemotron-70b-instruct',
   },
+  huggingface: {
+    label: 'Hugging Face',
+    type: 'openai-compat',
+    baseURL: 'https://api-inference.huggingface.co/v1',
+    placeholder: 'hf_...',
+    modelPlaceholder: 'meta-llama/Llama-3.3-70B-Instruct',
+  },
+  ollama: {
+    label: 'Ollama (Local)',
+    type: 'openai-compat',
+    baseURL: 'http://localhost:11434/v1',
+    placeholder: 'ollama (not required)',
+    modelPlaceholder: 'llama3.3',
+  },
+  lmstudio: {
+    label: 'LM Studio (Local)',
+    type: 'openai-compat',
+    baseURL: 'http://localhost:1234/v1',
+    placeholder: 'lm-studio (not required)',
+    modelPlaceholder: 'model-identifier',
+  },
   custom: {
     label: 'Custom',
     type: 'openai-compat',
