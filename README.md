@@ -1,3 +1,12 @@
+---
+title: OpenPencil
+emoji: ✏️
+colorFrom: blue
+colorTo: purple
+sdk: docker
+app_port: 7860
+---
+
 <p align="center">
   <img src="./apps/desktop/build/icon.png" alt="OpenPencil" width="120" />
 </p>

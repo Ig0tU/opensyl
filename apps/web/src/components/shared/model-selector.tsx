@@ -15,11 +15,12 @@ export const BUILTIN_MODEL_LISTS: Partial<
     { id: 'claude-sonnet-4-20250514', name: 'Claude Sonnet 4' },
   ],
   gemini: [
-    { id: 'gemini-3.1-pro-preview', name: 'Gemini 3.1 Pro' },
-    { id: 'gemini-3-flash-preview', name: 'Gemini 3 Flash' },
-    { id: 'gemini-3.1-flash-lite-preview', name: 'Gemini 3.1 Flash-Lite' },
-    { id: 'gemini-2.5-pro', name: 'Gemini 2.5 Pro' },
-    { id: 'gemini-2.5-flash', name: 'Gemini 2.5 Flash' },
+    { id: 'gemini-2.0-flash', name: 'Gemini 2.0 Flash' },
+    { id: 'gemini-2.0-flash-lite-preview-02-05', name: 'Gemini 2.0 Flash-Lite' },
+    { id: 'gemini-2.0-pro-exp-02-05', name: 'Gemini 2.0 Pro Experimental' },
+    { id: 'gemini-1.5-pro', name: 'Gemini 1.5 Pro' },
+    { id: 'gemini-1.5-flash', name: 'Gemini 1.5 Flash' },
+    { id: 'gemini-1.5-flash-8b', name: 'Gemini 1.5 Flash-8B' },
   ],
   minimax: [
     { id: 'MiniMax-M2.7', name: 'MiniMax M2.7' },
@@ -52,6 +53,21 @@ export const BUILTIN_MODEL_LISTS: Partial<
     { id: 'deepseek-v4-flash', name: 'DeepSeek V4 Flash' },
     { id: 'kimi-k2.5', name: 'Kimi K2.5' },
     { id: 'minimax-m2.5', name: 'MiniMax M2.5' },
+  ],
+  huggingface: [
+    { id: 'meta-llama/Llama-3.3-70B-Instruct', name: 'Llama 3.3 70B' },
+    { id: 'meta-llama/Meta-Llama-3.1-8B-Instruct', name: 'Llama 3.1 8B' },
+    { id: 'Qwen/Qwen2.5-72B-Instruct', name: 'Qwen 2.5 72B' },
+    { id: 'mistralai/Mistral-7B-Instruct-v0.3', name: 'Mistral 7B v0.3' },
+    { id: 'google/gemma-2-9b-it', name: 'Gemma 2 9B' },
+  ],
+  ollama: [
+    { id: 'llama3.3', name: 'Llama 3.3' },
+    { id: 'llama3.2', name: 'Llama 3.2' },
+    { id: 'qwen2.5-coder', name: 'Qwen 2.5 Coder' },
+    { id: 'mistral', name: 'Mistral' },
+    { id: 'phi3', name: 'Phi-3' },
+    { id: 'gemma2', name: 'Gemma 2' },
   ],
 };
 

@@ -34,6 +34,9 @@ export type BuiltinProviderPreset =
   | 'stepfun'
   | 'stepfun-coding'
   | 'nvidia'
+  | 'huggingface'
+  | 'ollama'
+  | 'lmstudio'
   | 'custom';
 
 export interface BuiltinProviderConfig {
